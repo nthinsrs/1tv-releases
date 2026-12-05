@@ -1,6 +1,6 @@
 # 1TV privacy policy
 
-Last updated: 2 December 2026
+Last updated: 5 December 2026
 
 1TV is an IPTV and media player for Windows, Android phones and Google TV. It has no server and no user accounts of its own, and its developer receives none of your data.
 
@@ -12,7 +12,7 @@ Your sources (including provider logins), favourites, watch progress, settings, 
 
 Sync is optional. When you choose **Sign in with Google**, 1TV asks for:
 
-- `drive.appdata`: access to a hidden folder in your Google Drive that only 1TV can read. 1TV keeps your synced data there, encrypted with AES-256-GCM (one file per device, plus a shared file older versions of 1TV read), and the random key that encrypts it. 1TV can't see or change any other file in your Drive.
+- `drive.appdata`: access to a hidden folder in your Google Drive that only 1TV can read. 1TV keeps your synced data there, including your provider logins (one file per device, plus a shared file older versions of 1TV read). The files are encrypted with AES-256-GCM, and the random key that encrypts them is kept in the same folder: the encryption protects a copy of a file on its own, while your Google account protects the folder. Keep 2-Step Verification on for that account. 1TV can't see or change any other file in your Drive.
 - `email` and `openid`: your account's email address, shown in Settings so you know which account syncs.
 
 This data goes straight between your devices and your Google account. 1TV doesn't send it anywhere else, and doesn't use it for advertising or anything other than sync. To stop syncing, choose **Sign out** in Settings. To delete the synced data, open Google Drive → Settings → Manage apps → 1TV → Delete hidden app data, then remove 1TV's access at https://myaccount.google.com/permissions.

@@ -21,7 +21,7 @@ This data goes straight between your devices and your Google account. 1TV doesn'
 
 ## Other services
 
-To show artwork, descriptions, subtitles and skip-intro times, 1TV sends titles (not your identity) to public services: Cinemeta, Wikidata, TVmaze, OpenSubtitles, TheIntroDB, AniSkip and Jikan. Streams and guides come from the providers you add. Updates are downloaded from this GitHub repository.
+To show artwork, descriptions, subtitles and skip-intro times, 1TV sends titles (not your identity) to public services: Cinemeta, Wikidata, TVmaze, OpenSubtitles, TheIntroDB, AniSkip and Jikan. Posters and backgrounds come from Metahub (images.metahub.space), by the title's IMDb ID. When you open a trailer, it plays in YouTube's embedded player (youtube-nocookie.com), so YouTube sees your IP address and which trailer you watch. Streams and guides come from the providers you add. Updates are downloaded from this GitHub repository.
 
 When a provider’s TV guide misses channels, 1TV downloads public guide files from EPGShare01 (epgshare01.online) and IPTV Nexus (dearbulut.github.io). 1TV only downloads files and sends nothing about you. It picks the files for the countries your channels come from, and those sites see your IP address, as any website does. Turn this off in Settings with **Fill missing guides from public guides**.
 
